@@ -1,0 +1,21 @@
+body {
+  font-family: sans-serif;
+  margin: 24px;
+}
+
+.container {
+  display: grid;
+  gap: 24px;
+}
+
+section {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+pre {
+  background: #f6f6f6;
+  padding: 12px;
+  white-space: pre-wrap;
+}

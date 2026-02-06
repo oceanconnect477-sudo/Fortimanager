@@ -1,0 +1,5 @@
+{
+  "results": [
+    {"policyid": 1, "name": "default-deny", "action": "deny"}
+  ]
+}
