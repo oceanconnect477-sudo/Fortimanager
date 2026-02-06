@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FortiGate Mass Deployment MVP</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <h1>FortiGate Mass Deployment MVP</h1>
+  <div class="container">
+    <section>
+      <h2>1) Target Devices</h2>
+      <div>
+        <input type="file" id="csvFile" />
+        <button onclick="importCsv()">Import CSV</button>
+      </div>
+      <button onclick="loadDevices()">Refresh Devices</button>
+      <pre id="deviceList"></pre>
+    </section>
+
+    <section>
+      <h2>2) Define Change Set</h2>
+      <button onclick="loadTemplates()">Refresh Templates</button>
+      <pre id="templateList"></pre>
+    </section>
+
+    <section>
+      <h2>3) Deploy & Results</h2>
+      <div>
+        <label>Template ID: <input id="templateId" /></label>
+        <button onclick="runPlan()">Plan (Dry-run)</button>
+        <button onclick="runDeployment()">Run</button>
+      </div>
+      <pre id="planResult"></pre>
+      <pre id="runResult"></pre>
+    </section>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
